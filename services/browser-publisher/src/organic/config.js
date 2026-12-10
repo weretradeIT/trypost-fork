@@ -95,7 +95,7 @@ export const ORGANIC_CONFIG = {
   // gets better platform reception.
   engine: (process.env.ORGANIC_ENGINE || 'chromium').toLowerCase(),
   // CamoFox HTTP endpoint + auth (the shared camofox-browser container).
-  camofoxBaseUrl: process.env.ORGANIC_CAMOFOX_BASE_URL || 'http://100.100.10.10:9377',
+  camofoxBaseUrl: process.env.ORGANIC_CAMOFOX_BASE_URL || 'http://100.109.131.48:9377',
   camofoxApiKey: process.env.ORGANIC_CAMOFOX_API_KEY || process.env.CAMOFOX_API_KEY || '',
   // How many scroll steps the CamoFox verified-scroll warmup performs.
   camofoxScrollSteps: num('ORGANIC_CAMOFOX_SCROLL_STEPS', 5),
