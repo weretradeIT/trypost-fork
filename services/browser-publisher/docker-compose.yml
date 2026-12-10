@@ -124,7 +124,7 @@ services:
       - FONTCONFIG_FILE=/app/fonts/99-mac-fonts.conf
       # A/B engine: chromium (default) | camofox. CamoFox = anti-detect Firefox.
       - ORGANIC_ENGINE=chromium
-      - ORGANIC_CAMOFOX_BASE_URL=http://100.100.10.10:9377
+      - ORGANIC_CAMOFOX_BASE_URL=http://100.109.131.48:9377
       - ORGANIC_CAMOFOX_SCROLL_STEPS=5
       # WAVE A — Bridge hardening (2026-09-22)
       # Click timeout for /browse/click (ms). Default was 10000; increased to
